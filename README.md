@@ -44,3 +44,7 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Kkktenta&layout=compact&hide=cmake,makefile&theme=transparent&hide_border=true" alt="Top Languages" />
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kkktenta&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
 </p>
+
+<p align="left">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quotes" />
+</p>
