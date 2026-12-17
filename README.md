@@ -14,13 +14,23 @@
 
 ### Connect with me:
 <p align="left">
-  <a href="https://instagram.com/Kkktenta" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
+  <a href="https://github.com/Kkktenta">
+    <img src="https://img.shields.io/badge/Kkktenta-0e75b6?style=flat" alt="Kkktenta" />
   </a>
-  <a href="https://twitter.com/Kkktenta" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
+  <a href="https://github.com/Kkktenta">
+    <img src="https://img.shields.io/github/followers/Kkktenta?label=Follow&style=social" alt="GitHub Follow" />
+  </a>
+  <a href="https://twitter.com/Kkktenta">
+    <img src="https://img.shields.io/twitter/follow/Kkktenta?style=social" alt="X Follow" />
+  </a>
+  <a href="https://instagram.com/Kkktenta">
+    <img src="https://img.shields.io/badge/Instagram-@Kkktenta-white?style=social&logo=instagram" alt="Instagram" />
+  </a>
+  <a href="mailto:juiklo@icloud.com">
+    <img src="https://img.shields.io/badge/Email-juiklo@icloud.com-white?style=social&logo=icloud" alt="Email" />
   </a>
 </p>
+
 
 ### Languages and Tools:
 <p align="left">
