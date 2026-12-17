@@ -3,10 +3,10 @@
 ### An AI Postgraduate Student at XJTU | Focusing on RecSys, Deep Learning & AI Engineering
 
 <p align="left">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Kkktenta.Kkktenta" alt="Profile Views" />
   <a href="https://github.com/Kkktenta">
     <img src="https://img.shields.io/badge/Kkktenta-0e75b6?style=flat" alt="Kkktenta" />
   </a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Kkktenta.Kkktenta" alt="Profile Views" />
   <a href="https://github.com/Kkktenta">
     <img src="https://img.shields.io/github/followers/Kkktenta?label=Follow&style=social" alt="GitHub Follow" />
   </a>
