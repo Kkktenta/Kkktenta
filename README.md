@@ -1,4 +1,4 @@
-# Hi 👋, I'm Kkktentacion
+# Hi 👋, I'm Kkktentacion 🧙
 
 ### An AI Postgraduate Student at XJTU | Focusing on RecSys, Deep Learning & AI Engineering
 
@@ -42,3 +42,8 @@
   <img align="top" height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Kkktenta&layout=compact&hide=cmake,makefile&theme=transparent&hide_border=true" alt="Top Languages" />
   <img align="top" height="165" src="https://github-readme-stats.vercel.app/api?username=Kkktenta&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
 </p>
+### GitHub Stats
+<p align="left">
+  <img src="https://github-stats-xi-six.vercel.app/api/stats?user=Kkktenta&theme=glass" alt="GitHub Stats" />
+</p>
+
