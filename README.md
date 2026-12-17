@@ -4,16 +4,6 @@
 
 <p align="left">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Kkktenta.Kkktenta" alt="Profile Views" />
-</p>
-
-- 🔭 I'm currently working on **Recommendation Systems (Retrieval & Precision Ranking) & AI Research**
-- 👯 I'm looking to collaborate on **Open-source RecSys Projects, PyTorch/TensorFlow Implementations**
-- 💬 Ask me about **Python, PyTorch, TensorFlow, Recommendation Systems**
-- 📫 How to reach me: **[juiklo@icloud.com](mailto:juiklo@icloud.com)**
-- ⚡ Fun fact: **Strength training enthusiast, home latte maker, and indie game player (Binding of Isaac / Stardew Valley)**
-
-### Connect with me
-<p align="left">
   <a href="https://github.com/Kkktenta">
     <img src="https://img.shields.io/badge/Kkktenta-0e75b6?style=flat" alt="Kkktenta" />
   </a>
@@ -30,6 +20,13 @@
     <img src="https://img.shields.io/badge/Email-juiklo@icloud.com-white?style=social&logo=icloud" alt="Email" />
   </a>
 </p>
+
+- 🔭 I'm currently working on **Recommendation Systems (Retrieval & Precision Ranking) & AI Research**
+- 👯 I'm looking to collaborate on **Open-source RecSys Projects, PyTorch/TensorFlow Implementations**
+- 💬 Ask me about **Python, PyTorch, TensorFlow, Recommendation Systems**
+- 📫 How to reach me: **[juiklo@icloud.com](mailto:juiklo@icloud.com)**
+- ⚡ Fun fact: **Strength training enthusiast, home latte maker, and indie game player (Binding of Isaac / Stardew Valley)**
+
 
 ### Tech Stack
 
