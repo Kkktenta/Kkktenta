@@ -12,7 +12,7 @@
 - 📫 How to reach me: **[juiklo@icloud.com](mailto:juiklo@icloud.com)**
 - ⚡ Fun fact: **Strength training enthusiast, home latte maker, and indie game player (Binding of Isaac / Stardew Valley)**
 
-### Connect with me:
+### Connect with me
 <p align="left">
   <a href="https://github.com/Kkktenta">
     <img src="https://img.shields.io/badge/Kkktenta-0e75b6?style=flat" alt="Kkktenta" />
@@ -31,7 +31,6 @@
   </a>
 </p>
 
-
 ### Tech Stack
 
 | Category | Technologies |
@@ -41,9 +40,8 @@
 | **Backend & Data** | `FastAPI` · `MySQL` · `Redis` · `Elasticsearch` · `Nginx` |
 | **DevOps & Tools** | `Linux` · `Docker` · `Git` |
 
-
-### GitHub Stats:
+### GitHub Stats
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Kkktenta&layout=compact&hide=cmake,makefile&theme=transparent&hide_border=true" alt="Top Languages" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kkktenta&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
+  <img align="top" height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Kkktenta&layout=compact&hide=cmake,makefile&theme=transparent&hide_border=true" alt="Top Languages" />
+  <img align="top" height="165" src="https://github-readme-stats.vercel.app/api?username=Kkktenta&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
 </p>
